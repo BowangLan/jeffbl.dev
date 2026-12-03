@@ -20,8 +20,9 @@
   pointer-events: none;
   z-index: 9999;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.65);
-  mix-blend-mode: difference;
+  /* Invert the content inside the dot while keeping the result muted. */
+  -webkit-backdrop-filter: invert(1) brightness(0.65);
+  backdrop-filter: invert(1) brightness(0.65);
 }
 
 @media (pointer: coarse), (prefers-reduced-motion: reduce) {
