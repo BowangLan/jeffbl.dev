@@ -19,7 +19,18 @@ export const HERO_SUBTEXT = "Design engineer in Palo Alto.";
 
 export const ABOUT_PARAGRAPHS = [
   "I'm a design engineer based in Palo Alto. I care about making complex workflows easier to navigate, from interfaces for exploring data to mobile and desktop apps.",
-  "I also build products across web, mobile, and desktop, including Husky Search, Tourius Sports, and C3 Desktop. I graduated from the University of Washington with a B.S. in Astronomy in 2025. Away from a keyboard, I'm usually on a badminton court.",
+  <span key="background">
+    I also build products across web, mobile, and desktop to solve my own problems
+    and my domains of interest. I graduated from the{" "}
+    <a
+      href="https://www.washington.edu/"
+      className="underline underline-offset-4 hover:text-neutral-100"
+    >
+      University of Washington
+    </a>{" "}
+    with a B.S. in Astronomy in 2026. Away from a keyboard, I'm usually on a
+    badminton court.
+  </span>,
 ];
 
 export const ABOUT_TECH = [
