@@ -1,36 +1,71 @@
-import Image from "next/image";
+"use client";
 
-export function TagPill({
-  tag,
-  size = "md",
-}: {
-  tag: Tag;
-  size?: "sm" | "md" | "lg";
-}) {
+import type { ReactNode } from "react";
+import { motion, useReducedMotion, type HTMLMotionProps } from "motion/react";
+import { cn } from "@/lib/utils";
+
+export type TagProps = Omit<HTMLMotionProps<"span">, "children"> & {
+  children?: ReactNode;
+};
+
+const edgeClips = {
+  left: {
+    rest: { clipPath: "inset(0px calc(100% - 1px) 0px 0px)" },
+    hover: { clipPath: "inset(0px calc(0% - 0px) 0px 0px)" },
+  },
+  right: {
+    rest: { clipPath: "inset(0px 0px 0px calc(100% - 1px))" },
+    hover: { clipPath: "inset(0px 0px 0px calc(0% - 0px))" },
+  },
+  top: {
+    rest: { clipPath: "inset(0px 0px calc(100% - 1px) 0px)" },
+    hover: { clipPath: "inset(0px 0px calc(0% - 0px) 0px)" },
+  },
+  bottom: {
+    rest: { clipPath: "inset(calc(100% - 1px) 0px 0px 0px)" },
+    hover: { clipPath: "inset(calc(0% - 0px) 0px 0px 0px)" },
+  },
+};
+
+const corners = [
+  { position: "top-0 left-0", horizontal: "left", vertical: "top" },
+  { position: "top-0 right-0", horizontal: "right", vertical: "top" },
+  { position: "bottom-0 left-0", horizontal: "left", vertical: "bottom" },
+  { position: "bottom-0 right-0", horizontal: "right", vertical: "bottom" },
+] as const;
+
+export function Tag({ className, children, ...props }: TagProps) {
+  const reducedMotion = useReducedMotion();
+  const transition = { duration: reducedMotion ? 0 : 0.2, ease: "easeOut" as const };
+
   return (
-    <span
-      key={tag.name}
-      className="inline-flex items-center px-4 py-2 text-white rounded-full cursor-default bg-blue-500/20 hover:bg-blue-500/40 trans"
+    <motion.span
+      initial="rest"
+      animate="rest"
+      whileHover="hover"
+      className={cn(
+        "relative inline-flex cursor-default select-none items-center gap-1 border border-neutral-700 text-[13px]/normal px-2 py-1 text-neutral-400 transition-colors duration-300",
+        className
+      )}
+      {...props}
     >
-      <div className="relative mr-1 lg:mr-1.5 translate-x-0 fcenter">
-        {/* <Image
-          src={"/icons/" + (tag.iconFileName || tag.slug + ".svg")}
-          alt={tag.name}
-          width={18 * (tag.iconScale || 1)}
-          height={18 * (tag.iconScale || 1)}
-        /> */}
-      </div>
-      <div className="text-sm">{tag.name}</div>
-    </span>
-  );
-}
-
-export function TagPillGroup({ tags }: { tags: Tag[] }) {
-  return (
-    <div className="flex flex-wrap items-center flex-none gap-2">
-      {tags.map((tag) => (
-        <TagPill tag={tag} key={tag.name} />
-      ))}
-    </div>
+      {children}
+      <span aria-hidden="true" className="pointer-events-none absolute -inset-px">
+        {corners.map(({ position, horizontal, vertical }) => (
+          <span key={position} className={cn("absolute h-[calc(50%+0.5px)] w-[calc(50%+0.5px)]", position)}>
+            <motion.span
+              className={cn("absolute h-px w-full bg-foreground", position)}
+              variants={edgeClips[horizontal]}
+              transition={transition}
+            />
+            <motion.span
+              className={cn("absolute h-full w-px bg-foreground", position)}
+              variants={edgeClips[vertical]}
+              transition={transition}
+            />
+          </span>
+        ))}
+      </span>
+    </motion.span>
   );
 }

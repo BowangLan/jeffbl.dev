@@ -1,5 +1,6 @@
 "use client";
 
+import { Tag } from "@/components/ui/Tag";
 import DefaultLayout from "@/components/layout/DefaultLayout";
 import { PageTitle } from "@/components/ui/title";
 import { HOME_PAGE_PROJECTS } from "@/constants/my-data";
@@ -53,12 +54,9 @@ export default function ProjectsPage() {
                 {project.tags?.length ? (
                   <div className="flex flex-wrap gap-2">
                     {project.tags.map((tag) => (
-                      <span
-                        key={tag.name}
-                        className="rounded-full border border-neutral-800 px-2 py-1 text-[11px] uppercase tracking-wide text-neutral-400"
-                      >
+                      <Tag key={tag.slug} className="border-neutral-800">
                         {tag.name}
-                      </span>
+                      </Tag>
                     ))}
                   </div>
                 ) : null}

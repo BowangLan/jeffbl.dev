@@ -1,8 +1,8 @@
+import { Tag } from "@/components/ui/Tag";
 import Link from "next/link";
 import { SectionTitle } from "@/components/ui/title";
 import { ExternalLink } from "./Link";
 import { HOME_PAGE_PROJECTS } from "@/constants/my-data";
-import { TeckStackIcons } from "./TechStack";
 
 export function FeaturedProjectsSection() {
   const projects = HOME_PAGE_PROJECTS.filter((project) => project.current);
@@ -40,16 +40,9 @@ export function FeaturedProjectsSection() {
               {/* Stack */}
               <div className="flex items-center gap-2 flex-wrap">
                 {project.tags.map((tag) => (
-                  <span
-                    key={tag.slug}
-                    className="text-xs text-neutral-400 group-hover/project:text-neutral-100 trans rounded-md flex items-center gap-1 border border-neutral-800 group-hover/project:border-neutral-500 px-2 py-1 cursor-default select-none"
-                    style={{
-                      borderStyle: "dashed",
-                    }}
-                  >
-                    {/* <TeckStackIcons.react className="text-neutral-400" /> */}
+                  <Tag key={tag.slug} className="border-dashed border-neutral-800 group-hover/project:text-neutral-100">
                     {tag.name}
-                  </span>
+                  </Tag>
                 ))}
               </div>
             </article>

@@ -1,5 +1,6 @@
 "use client";
 
+import { Tag } from "@/components/ui/Tag";
 import { motion } from "motion/react";
 import { V1Section } from "./v1-section";
 import { ABOUT_PARAGRAPHS, ABOUT_TECH, V1_TRANSITION } from "./v1-constants";
@@ -29,12 +30,9 @@ export function AboutSectionV1() {
           className="mt-2 flex flex-wrap items-center gap-2"
         >
           {ABOUT_TECH.map((tech) => (
-            <span
-              key={tech}
-              className="cursor-default select-none rounded-md border border-neutral-700 px-2 py-1 text-xs text-neutral-400 hover:border-neutral-500 hover:text-neutral-100 transition-colors duration-300"
-            >
+            <Tag key={tech} className="hover:text-neutral-100">
               {tech}
-            </span>
+            </Tag>
           ))}
         </motion.div>
       </div>

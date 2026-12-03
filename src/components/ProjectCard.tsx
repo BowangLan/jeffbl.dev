@@ -1,3 +1,4 @@
+import { Tag } from "@/components/ui/Tag";
 import Link from "next/link";
 import { PiArrowUpRightBold } from "react-icons/pi";
 
@@ -34,12 +35,9 @@ export function ProjectCard({ project }: ProjectCardProps) {
 
       <div className="flex flex-wrap items-center gap-2 mt-4">
         {project.tags.map((tag) => (
-          <span
-            key={tag.slug}
-            className="flex cursor-default select-none items-center gap-1 rounded-md border border-neutral-700 px-2 py-1 text-xs text-neutral-400 transition-colors duration-300 group-hover/project:border-neutral-500 group-hover/project:text-neutral-100"
-          >
+          <Tag key={tag.slug} className="group-hover/project:text-neutral-100">
             {tag.name}
-          </span>
+          </Tag>
         ))}
       </div>
     </article>

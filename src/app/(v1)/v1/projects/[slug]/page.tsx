@@ -1,3 +1,4 @@
+import { Tag } from "@/components/ui/Tag";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -114,12 +115,7 @@ export default async function V1ProjectDetailPage({
           <h2 className="text-sm text-neutral-500">Built with</h2>
           <div className="flex flex-wrap items-center gap-2">
             {project.tags.map((tag) => (
-              <span
-                key={tag.slug}
-                className="cursor-default select-none rounded-md border border-neutral-700 px-2 py-1 text-xs text-neutral-400"
-              >
-                {tag.name}
-              </span>
+              <Tag key={tag.slug}>{tag.name}</Tag>
             ))}
           </div>
         </section>
