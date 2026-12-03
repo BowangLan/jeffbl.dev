@@ -27,9 +27,9 @@ export function ExperienceTimelineSectionV1() {
             whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
             viewport={{ once: true, margin: "-30px" }}
             transition={{ ...V1_TRANSITION, delay: i * 0.08 }}
-            className="grid gap-x-8 gap-y-2 sm:grid-cols-[176px_1fr]"
+            className="grid gap-x-8 gap-y-2 sm:grid-cols-[192px_1fr] sm:items-baseline"
           >
-            <p className="font-mono text-xs leading-6 text-neutral-500">
+            <p className="font-mono text-base leading-6 text-neutral-500">
               {formatDateString(experience.dateRange.start)}
               {" - "}
               {experience.dateRange.ongoing
@@ -39,7 +39,7 @@ export function ExperienceTimelineSectionV1() {
 
             <div className="flex flex-col gap-2">
               <div className="flex flex-col gap-0.5">
-                <h3 className="text-base font-normal text-neutral-100">
+                <h3 className="text-base font-normal leading-6 text-neutral-100">
                   {experience.organization}
                 </h3>
                 <p className="text-sm text-neutral-500">{experience.title}</p>
