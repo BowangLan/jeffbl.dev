@@ -24,10 +24,10 @@
 //             <span className="font-bold primary-gradient">Jeffrey Lan</span>
 //           </h1>
 //           <div className="text-base tracking-wide text-center lg:pt-3 sm:text-xl md:text-2xl text-slate-300">
-//             Full-Stack Software Engineer and Founder
+//             Design Engineer
 //           </div>
 //           <div className="text-sm italic font-bold tracking-wide text-center md:text-base lg:text-lg primary-gradient-2">
-//             Actively looking for full-time SDE positions starting in June 2024!
+//             Open to design engineering, frontend, and product engineering opportunities.
 //           </div>
 //           <div className="flex items-center pt-3 md:gap-4">
 //             {/* <ContactMeButton /> */}

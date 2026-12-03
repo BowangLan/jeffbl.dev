@@ -1,15 +1,16 @@
-# Jeffrey Lan (Bowang Lan) — Developer Profile & Persona
+# Jeffrey Lan (Bowang Lan) — Design Engineer Profile & Persona
 
 > Synthesized from 6 years of GitHub history (245 repositories, 2020–2026) on
-> [github.com/BowangLan](https://github.com/BowangLan). Last updated: July 2026.
+> [github.com/BowangLan](https://github.com/BowangLan). Profile and project copy
+> updated: December 2026. Contribution statistics are a July 2026 snapshot.
 
 ## Identity
 
-Jeffrey Lan is a full-stack software engineer, founder, and astronomy student at the
-University of Washington, based in Seattle. He builds aesthetic, product-grade web,
-mobile, and desktop applications end to end, with a distinct pull toward data-heavy
-problems: scraping it, structuring it, connecting it into graphs, and making it
-explorable through carefully designed interfaces.
+Jeffrey Lan is a design engineer based in Palo Alto, California.
+He graduated from the University of Washington with a B.S. in Astronomy in August
+2025. His work spans web, mobile, and
+desktop applications, with a focus on complex workflows, reusable UI systems, and
+making data explorable through carefully designed interfaces.
 
 Fluent in English and Mandarin. Plays badminton seriously enough that it became a
 product line. Reads sci-fi and fantasy.
@@ -34,9 +35,9 @@ increasingly builds *with* AI agents as part of his workflow, not just as a feat
 | 2023 | 724 |
 | 2024 | 1,028 |
 | 2025 | 1,384 |
-| 2026 (through July 3) | 1,047 — on pace for ~2,100 |
+| 2026 (through July 3) | 1,047 |
 
-Steady acceleration every single year; the last 12 months alone: **1,912 contributions**.
+At the July 2026 snapshot, the preceding 12 months totaled **1,912 contributions**.
 
 ## The long arcs (recurring themes)
 
@@ -48,13 +49,17 @@ ambition and better tools each time.
 - **uw-tools** (2021) — Python scrapers + a Canvas LMS API client
 - **Better Grades** (2024) — Chrome extension enhancing Canvas for students
 - **My Canvas / C3** (2024–25) — Electron desktop app for Canvas, now aimed at instructors ([c3teach.com](https://c3teach.com))
-- **Husky Search** (2025–26) — deployed course search & planning platform with prereq
-  graphs, schedule builder, and automated data ingestion ([huskysearch.fyi](https://huskysearch.fyi))
+- **Husky Search** (2025–present) — course search and planning across all three UW
+  campuses, with a PostgreSQL data pipeline and live enrollment updates using
+  Convex and Redis. Reduced prerendered homepage HTML by 92% in a production build
+  ([huskysearch.fyi](https://huskysearch.fyi)).
 
 ### 2. Badminton — hobby fused with the project pipeline
-Tournament management (Toural, 2023–24) → tournament mobile app headed for the App
-Store (Tourius, 2025–26, Expo + Convex) → computer-vision match analysis (Good-Badminton
-fork, footwork analysis, 2026). When he loves something, he builds software for it.
+Tournament management (Toural, 2023–24) → web and mobile tournament tooling
+(Tourius Sports, Expo + Convex), alongside computer-vision match analysis
+(Good-Badminton fork, footwork analysis, 2026). Recent Tourius work includes a
+reusable React Native design system, redesigned tournament and draw screens, and
+persistent sync jobs with separate schedules, retries, and an admin status view.
 
 ### 3. AI & LLM tooling (2023 → accelerating)
 ChatGPT Archive (2023 Chrome extension for organizing conversations) → resume-editor
@@ -65,7 +70,7 @@ claude-agent-sdk based agent orchestration playground with its own dashboard) �
 default working mode.
 
 ### 4. Astronomy — real, not decorative
-Astronomy major backed by code: the HelioLinc investigation (trans-Neptunian object
+Astronomy degree backed by code: the HelioLinc investigation (trans-Neptunian object
 detection algorithm, 2023) and 2026 work on UW's Manastash Ridge Observatory —
 camera control (evora client/server), telescope control systems in C++
 (TCS, Focus-Controller, dome-paddle), and the observatory website.
@@ -108,16 +113,14 @@ extensions (2023–24) → the current stack.
 
 ## Positioning (for bios, portfolio copy, resumes)
 
-**Short:** "Full-stack engineer and founder in Seattle. I build products end to end —
-web, mobile, and desktop — with a focus on data-rich interfaces and carefully tuned
-interaction design."
+**Short:** "Design engineer in Palo Alto. I build products across web, mobile, and
+desktop, with a focus on complex workflows, data visualization, and reusable UI
+systems."
 
-**Medium:** "I'm Jeffrey, a software engineer, founder, and astronomy student at the
-University of Washington. Over six years I've gone from Python scrapers to shipping
-deployed products: a course-planning platform for UW students, a Canvas desktop app for
-instructors, a badminton tournament app, and a growing set of AI-agent tools. I adopt
-new stacks early, live in monorepos, and care as much about how software feels as what
-it does."
+**Medium:** "I'm Jeffrey, a design engineer based in Palo Alto. I build products
+across web, mobile, and desktop, including Husky Search, Tourius Sports,
+and C3 Desktop. I graduated from the University of Washington with a B.S. in
+Astronomy in 2025, and care as much about how software feels as what it does."
 
 **Themes to lead with:** long-arc persistence (same problem, rebuilt until it ships),
 breadth across platforms (web/mobile/desktop/hardware), AI-native workflow, taste.
