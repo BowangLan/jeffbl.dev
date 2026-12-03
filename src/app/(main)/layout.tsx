@@ -17,11 +17,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <body
+    <div
       className={`${fontSans.variable} ${fontMono.variable} bg-neutral-900 min-h-screen max-w-screen overflow-x-hidden font-thin flex flex-col antialiased`}
     >
       {children}
       <Footer />
-    </body>
+    </div>
   );
 }

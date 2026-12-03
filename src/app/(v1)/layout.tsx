@@ -15,11 +15,11 @@ export default function V1Layout({
   children: React.ReactNode;
 }) {
   return (
-    <body
+    <div
       className={`${fontSans.variable} ${GeistMono.variable} v1-cursor-root font-sans bg-neutral-900 min-h-screen max-w-screen overflow-x-hidden flex flex-col antialiased selection:bg-blue-800 selection:text-white`}
     >
       <CustomCursor />
       {children}
-    </body>
+    </div>
   );
 }

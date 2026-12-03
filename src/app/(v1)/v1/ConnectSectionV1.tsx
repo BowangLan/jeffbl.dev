@@ -40,7 +40,7 @@ export function ConnectSectionV1() {
           className="mt-2 flex items-center gap-6"
         >
           <SocialItems iconSize={20} stagger={0.05} />
-          <span className="v1-line h-4 w-px" />
+          <span className="bg-border h-4 w-px" />
           <ExternalLink
             href={RESUME_URL}
             className="text-sm text-neutral-400 hover:text-neutral-100"
@@ -56,7 +56,7 @@ export function ConnectSectionV1() {
 export function V1Footer() {
   return (
     <footer className="relative w-full">
-      <div className="v1-line absolute top-0 left-0 h-px w-full pointer-events-none" />
+      <div className="bg-border absolute top-0 left-0 h-px w-full pointer-events-none" />
       <div
         className="mx-auto flex w-full items-center justify-between px-8 py-6"
         style={{ maxWidth: 56 * 16 }}

@@ -1,7 +1,6 @@
 "use client";
 
 import { V1Hero } from "./v1/v1-hero";
-import { V1StickyHeader } from "./v1/v1-sticky-header";
 import { AboutSectionV1 } from "./v1/AboutSectionV1";
 import { FeaturedProjectsSectionV1 } from "./v1/FeaturedProjectsSectionV1";
 import { ExperienceTimelineSectionV1 } from "./v1/ExperienceTimelineSectionV1";
@@ -14,7 +13,6 @@ export default function V1() {
 
   return (
     <>
-      <V1StickyHeader />
       <V1Hero />
       {initStep === 2 && (
         <>

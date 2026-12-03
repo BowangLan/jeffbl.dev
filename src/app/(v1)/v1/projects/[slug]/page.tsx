@@ -99,7 +99,7 @@ export default async function V1ProjectDetailPage({
         </header>
 
         <section className="relative flex flex-col gap-5 pt-10">
-          <div className="v1-line absolute top-0 -left-8 -right-8 h-px pointer-events-none" />
+          <div className="bg-border absolute top-0 -left-8 -right-8 h-px pointer-events-none" />
           {paragraphs.map((paragraph, i) => (
             <p
               key={i}

@@ -46,7 +46,7 @@ export default function V1ProjectsPage() {
         </section>
 
         <section className="relative flex flex-col gap-6 pt-12">
-          <div className="v1-line absolute top-0 -left-8 -right-8 h-px pointer-events-none" />
+          <div className="bg-border absolute top-0 -left-8 -right-8 h-px pointer-events-none" />
           <h2 className="text-xl font-light text-neutral-200">More projects</h2>
           <ProjectGrid projects={ARCHIVE_PROJECTS} />
         </section>

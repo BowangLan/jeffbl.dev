@@ -1,8 +1,3 @@
-/* Hairlines that frame the v1 layout — single source of truth for line color */
-.v1-line {
-  background: rgb(38 38 38); /* neutral-800 */
-}
-
 /* Custom cursor is only active for fine pointers (mouse/trackpad) */
 @media (pointer: fine) {
   .v1-cursor-root,

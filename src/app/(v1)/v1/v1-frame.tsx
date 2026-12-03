@@ -6,11 +6,11 @@ export function V1Frame() {
   return (
     <>
       <div
-        className="v1-line fixed top-0 bottom-0 z-10 w-px pointer-events-none left-1/2"
+        className="bg-border fixed top-0 bottom-0 z-10 w-px pointer-events-none left-1/2"
         style={{ transform: `translateX(${-HERO_WIDTH_2 / 2}px)` }}
       />
       <div
-        className="v1-line fixed top-0 bottom-0 z-10 w-px pointer-events-none left-1/2"
+        className="bg-border fixed top-0 bottom-0 z-10 w-px pointer-events-none left-1/2"
         style={{ transform: `translateX(${HERO_WIDTH_2 / 2}px)` }}
       />
     </>

@@ -107,7 +107,7 @@ export function V1Hero() {
         variants={leftLineVariants}
         initial={reducedMotion ? false : "initial"}
         animate={animateStep}
-        className="v1-line fixed top-0 bottom-0 w-px z-10 pointer-events-none left-1/2"
+        className="bg-border fixed top-0 bottom-0 w-px z-10 pointer-events-none left-1/2"
       />
 
       {/* Right vertical line */}
@@ -115,7 +115,7 @@ export function V1Hero() {
         variants={rightLineVariants}
         initial={reducedMotion ? false : "initial"}
         animate={animateStep}
-        className="v1-line fixed top-0 bottom-0 w-px z-10 pointer-events-none left-1/2"
+        className="bg-border fixed top-0 bottom-0 w-px z-10 pointer-events-none left-1/2"
       />
 
       {/* Hero content — horizontal lines are absolute inside so they scroll with the hero */}
@@ -132,7 +132,7 @@ export function V1Hero() {
           variants={topLineVariants}
           initial={reducedMotion ? false : "initial"}
           animate={animateStep}
-          className="v1-line absolute top-0 h-px z-10 pointer-events-none"
+          className="bg-border absolute top-0 h-px z-10 pointer-events-none"
           style={{ width: "100vw", left: "50%", x: "-50%" }}
         />
 
@@ -141,7 +141,7 @@ export function V1Hero() {
           variants={bottomLineVariants}
           initial={reducedMotion ? false : "initial"}
           animate={animateStep}
-          className="v1-line absolute bottom-0 h-px z-10 pointer-events-none"
+          className="bg-border absolute bottom-0 h-px z-10 pointer-events-none"
           style={{ width: "100vw", left: "50%", x: "-50%" }}
         />
 

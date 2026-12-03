@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { GlobalProviders } from "./providers";
+import GlobalFrame from "@/components/GlobalFrame";
 
 const fontSans = Geist({
   subsets: ["latin"],
@@ -42,7 +43,10 @@ export default function RootLayout({
             href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
           />
         </head>
-        {children}
+        <body className={`${fontSans.variable} ${fontMono.variable}`}>
+          {children}
+          <GlobalFrame />
+        </body>
       </html>
     </GlobalProviders>
   );

@@ -20,7 +20,7 @@ export function V1Section({
   return (
     <section className="relative w-full">
       {hairline && (
-        <div className="v1-line absolute top-0 left-0 h-px w-full pointer-events-none" />
+        <div className="bg-border absolute top-0 left-0 h-px w-full pointer-events-none" />
       )}
       <div
         className={cn("mx-auto w-full px-8 pt-12 pb-16", className)}
