@@ -18,8 +18,6 @@ import {
 const TRANSITION_STEP1 = { ease: V1_EASE, type: "tween" as const, duration: 1 };
 const TRANSITION_STEP2 = { ease: V1_EASE, type: "tween" as const, duration: 0.6 };
 
-const INTRO_SEEN_KEY = "v1-intro-seen";
-
 // Vertical lines frame the content column. Both persist in step 2 so the
 // whole page reads as a single hairline-framed column.
 const leftLineVariants = {
@@ -72,15 +70,14 @@ export function V1Hero() {
   useEffect(() => {
     if (initStep !== 1) return;
 
-    // Skip the intro for reduced motion and for repeat visits in this session.
-    if (reducedMotion || sessionStorage.getItem(INTRO_SEEN_KEY)) {
+    // Replay the intro on every page load unless reduced motion is preferred.
+    if (reducedMotion) {
       setInitStep(2);
       return;
     }
 
     if (!timeoutRef.current) {
       timeoutRef.current = setTimeout(() => {
-        sessionStorage.setItem(INTRO_SEEN_KEY, "1");
         setInitStep(2);
       }, STEP_1_DURATION);
     }
