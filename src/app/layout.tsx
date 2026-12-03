@@ -26,7 +26,7 @@ export default function RootLayout({
 }) {
   return (
     <GlobalProviders>
-      <html lang="en" className="dark">
+      <html lang="en" className="dark bg-neutral-900">
         <head>
           {/* umami analytics */}
           {process.env.NODE_ENV === "production" && (
@@ -43,7 +43,7 @@ export default function RootLayout({
             href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
           />
         </head>
-        <body className={`${fontSans.variable} ${fontMono.variable}`}>
+        <body className={`${fontSans.variable} ${fontMono.variable} bg-neutral-900`}>
           {children}
           <GlobalFrame />
         </body>
