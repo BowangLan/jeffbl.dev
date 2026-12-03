@@ -1,0 +1,383 @@
+{
+  "method": "Pillow: aspect-preserving Lanczos resize and solid-color padding only",
+  "projects": [
+    {
+      "slug": "husky-search-web",
+      "title": "Husky Search \u2014 Web",
+      "sourcePath": "/Users/bowanglan/Downloads/349shots_so.png",
+      "sourceSha256": "4591bd0c4f00163668bafcc41634a27aa4e427057f1c4886fa59c1bbefcdf130",
+      "sourceDimensions": [
+        1920,
+        1440
+      ],
+      "selectionReason": "Existing promotional composition; visible branding, course detail and chart.",
+      "background": "#282066",
+      "variants": {
+        "square": {
+          "file": "husky-search-web-square.png",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "imageBounds": [
+            0,
+            128,
+            1024,
+            896
+          ],
+          "crop": null
+        },
+        "4x3": {
+          "file": "husky-search-web-4x3.png",
+          "dimensions": [
+            1200,
+            900
+          ],
+          "imageBounds": [
+            0,
+            0,
+            1200,
+            900
+          ],
+          "crop": null
+        }
+      }
+    },
+    {
+      "slug": "husky-search-ios",
+      "title": "Husky Search \u2014 iOS",
+      "sourcePath": "/Users/bowanglan/Dev/husky-search/docs/design/signal-ios-screenshots/home.png",
+      "sourceSha256": "9ec9100da6f80f745b4f9d72d66bf07f26ae91972128715e0a4173e0de128d2d",
+      "sourceDimensions": [
+        390,
+        844
+      ],
+      "selectionReason": "Browser-rendered React Native review screen, not a device capture; clear HUSKY branding.",
+      "background": "#24201e",
+      "variants": {
+        "square": {
+          "file": "husky-search-ios-square.png",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "imageBounds": [
+            294,
+            41,
+            729,
+            983
+          ],
+          "crop": null
+        },
+        "4x3": {
+          "file": "husky-search-ios-4x3.png",
+          "dimensions": [
+            1200,
+            900
+          ],
+          "imageBounds": [
+            408,
+            36,
+            791,
+            864
+          ],
+          "crop": null
+        }
+      }
+    },
+    {
+      "slug": "linear-canvas",
+      "title": "Linear Canvas",
+      "sourcePath": "/Users/bowanglan/Desktop/LinearCanvas/screenshot-new-home.png",
+      "sourceSha256": "e883d6bd4ef3053189b0241d5cfe3279fbcb539c3ead0de2d418d48e2a7dfa4b",
+      "sourceDimensions": [
+        1280,
+        800
+      ],
+      "selectionReason": "Clean home dashboard with courses and upcoming assignments.",
+      "background": "#252136",
+      "variants": {
+        "square": {
+          "file": "linear-canvas-square.png",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "imageBounds": [
+            41,
+            217,
+            983,
+            806
+          ],
+          "crop": null
+        },
+        "4x3": {
+          "file": "linear-canvas-4x3.png",
+          "dimensions": [
+            1200,
+            900
+          ],
+          "imageBounds": [
+            36,
+            97,
+            1164,
+            802
+          ],
+          "crop": null
+        }
+      }
+    },
+    {
+      "slug": "my-canvas",
+      "title": "My Canvas",
+      "sourcePath": "/Users/bowanglan/Desktop/Images/Canvas_Themes/my-canvas-uniform-dark.png",
+      "sourceSha256": "fafa557c2488779722399d36dfe9a37fc2bf5614b55c6ee269f6ff61000c7823",
+      "sourceDimensions": [
+        2824,
+        1824
+      ],
+      "selectionReason": "Earlier Canvas redesign; exact association with Better Grades is unconfirmed.",
+      "background": "#24262c",
+      "variants": {
+        "square": {
+          "file": "my-canvas-square.png",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "imageBounds": [
+            41,
+            208,
+            983,
+            816
+          ],
+          "crop": null
+        },
+        "4x3": {
+          "file": "my-canvas-4x3.png",
+          "dimensions": [
+            1200,
+            900
+          ],
+          "imageBounds": [
+            36,
+            85,
+            1164,
+            814
+          ],
+          "crop": null
+        }
+      }
+    },
+    {
+      "slug": "youtube-muse",
+      "title": "YouTube Muse",
+      "sourcePath": "/Users/bowanglan/Downloads/Screenshot_26-2-2026_105316_youtubemuse.app.jpeg",
+      "sourceSha256": "1405a5d68f4b1972744bd5861a6647e5c8c5a8e02497ba3a99176fc29757aaf7",
+      "sourceDimensions": [
+        2738,
+        1893
+      ],
+      "selectionReason": "Updated navigation, colorful playlist cards and visible bottom player.",
+      "background": "#25242a",
+      "variants": {
+        "square": {
+          "file": "youtube-muse-square.png",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "imageBounds": [
+            41,
+            186,
+            983,
+            837
+          ],
+          "crop": null
+        },
+        "4x3": {
+          "file": "youtube-muse-4x3.png",
+          "dimensions": [
+            1200,
+            900
+          ],
+          "imageBounds": [
+            36,
+            60,
+            1164,
+            840
+          ],
+          "crop": null
+        }
+      }
+    },
+    {
+      "slug": "napsis-learn",
+      "title": "Napsis Learn",
+      "sourcePath": "/Users/bowanglan/Downloads/Screenshot_23-5-2025_225139_napsislearn.com.jpeg",
+      "sourceSha256": "739dd6ddae5b454857aa498b054a240893208475201950e7b96fb7497ed51917",
+      "sourceDimensions": [
+        3068,
+        1761
+      ],
+      "selectionReason": "Older learning dashboard; distinct from the current Napsis notes app.",
+      "background": "#20312b",
+      "variants": {
+        "square": {
+          "file": "napsis-learn-square.png",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "imageBounds": [
+            41,
+            241,
+            983,
+            782
+          ],
+          "crop": null
+        },
+        "4x3": {
+          "file": "napsis-learn-4x3.png",
+          "dimensions": [
+            1200,
+            900
+          ],
+          "imageBounds": [
+            36,
+            126,
+            1164,
+            773
+          ],
+          "crop": null
+        }
+      }
+    },
+    {
+      "slug": "tourius-sports",
+      "title": "Tourius Sports",
+      "sourcePath": "/Users/bowanglan/Dev/tourius-mono/apps/web/docs/seo/v2.touriusports.pro-audit/screenshots/tournament-1440.png",
+      "sourceSha256": "3ade09bc7fa162c208e8a3132a9aa91756312ea8f440d981a208b7f521e5c0ae",
+      "sourceDimensions": [
+        1440,
+        844
+      ],
+      "selectionReason": "Clean tournament results screen without development overlays or test titles.",
+      "background": "#e9eeeb",
+      "variants": {
+        "square": {
+          "file": "tourius-sports-square.png",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "imageBounds": [
+            41,
+            236,
+            983,
+            788
+          ],
+          "crop": null
+        },
+        "4x3": {
+          "file": "tourius-sports-4x3.png",
+          "dimensions": [
+            1200,
+            900
+          ],
+          "imageBounds": [
+            36,
+            119,
+            1164,
+            780
+          ],
+          "crop": null
+        }
+      }
+    },
+    {
+      "slug": "astro-lc",
+      "title": "Astro LC",
+      "sourcePath": "/Users/bowanglan/Dev/astro-lc/artifacts/tess-tutorial-browser/10-sap-pld-comparison.png",
+      "sourceSha256": "7bd0ee5491dece271b6697c6b684b5bf9e06461a2e2ba11b810cf6e4af43fc58",
+      "sourceDimensions": [
+        1280,
+        800
+      ],
+      "selectionReason": "Scientific studio with light curves, periodogram and pixel preview; no debugger banner.",
+      "background": "#202a33",
+      "variants": {
+        "square": {
+          "file": "astro-lc-square.png",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "imageBounds": [
+            41,
+            217,
+            983,
+            806
+          ],
+          "crop": null
+        },
+        "4x3": {
+          "file": "astro-lc-4x3.png",
+          "dimensions": [
+            1200,
+            900
+          ],
+          "imageBounds": [
+            36,
+            97,
+            1164,
+            802
+          ],
+          "crop": null
+        }
+      }
+    },
+    {
+      "slug": "fitness-app",
+      "title": "Fitness App",
+      "sourcePath": "/Users/bowanglan/Desktop/Simulator_Media/Screenshots/Simulator Screenshot - iPhone 16 Pro Max - 2025-10-02 at 23.01.07.png",
+      "sourceSha256": "bac3726386b00ffb3affc6189c7da6c173127d803158b92a9e24b3e66176d673",
+      "sourceDimensions": [
+        1320,
+        2868
+      ],
+      "selectionReason": "Project name unconfirmed; selected maroon workout home screen.",
+      "background": "#301e25",
+      "variants": {
+        "square": {
+          "file": "fitness-app-square.png",
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "imageBounds": [
+            295,
+            41,
+            729,
+            983
+          ],
+          "crop": null
+        },
+        "4x3": {
+          "file": "fitness-app-4x3.png",
+          "dimensions": [
+            1200,
+            900
+          ],
+          "imageBounds": [
+            409,
+            36,
+            790,
+            864
+          ],
+          "crop": null
+        }
+      }
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import { PageTitle } from "@/components/ui/title";
 import { HOME_PAGE_PROJECTS } from "@/constants/my-data";
 import Link from "next/link";
 import { PiArrowUpRightBold } from "react-icons/pi";
+import { ProjectThumbnail } from "@/components/ProjectThumbnail";
 
 export default function ProjectsPage() {
   const projects = HOME_PAGE_PROJECTS;
@@ -23,6 +24,9 @@ export default function ProjectsPage() {
                 key={project.slug}
                 className="group flex flex-col gap-3 border-b border-neutral-800/70 pb-6 last:border-b-0"
               >
+                <div className="w-full max-w-md">
+                  <ProjectThumbnail project={project} />
+                </div>
                 <div className="flex items-start justify-between gap-4">
                   <h3 className="text-base font-normal text-neutral-100 group-hover:text-neutral-50 trans">
                     {project.websiteUrl ? (

@@ -34,6 +34,10 @@ interface Project {
   longDescription: string;
   websiteUrl?: string;
   githubUrl?: string;
+  thumbnail?: {
+    src: string;
+    alt: string;
+  };
   dateRange: DateRange;
   tags: Tag[];
   content: any[];

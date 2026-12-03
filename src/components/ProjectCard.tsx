@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PiArrowUpRightBold } from "react-icons/pi";
+import { ProjectThumbnail } from "./ProjectThumbnail";
 
 interface ProjectCardProps {
   project: Project;
@@ -8,6 +9,13 @@ interface ProjectCardProps {
 export function ProjectCard({ project }: ProjectCardProps) {
   return (
     <article className="group/project flex flex-col">
+      <Link
+        href={`/v1/projects/${project.slug}`}
+        aria-label={`View ${project.title} project`}
+        className="rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-neutral-400"
+      >
+        <ProjectThumbnail project={project} />
+      </Link>
       <h3 className="flex items-center gap-2 text-base/normal text-neutral-100">
         <Link
           href={`/v1/projects/${project.slug}`}
