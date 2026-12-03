@@ -6,10 +6,9 @@
 
 ## Identity
 
-Jeffrey Lan is a design engineer at GeoSpatios, based in Palo Alto, California.
+Jeffrey Lan is a design engineer based in Palo Alto, California.
 He graduated from the University of Washington with a B.S. in Astronomy in August
-2025. He designs and builds Air-OS interfaces for exploring aircraft movement,
-weather, and operational constraints over time. His work spans web, mobile, and
+2025. His work spans web, mobile, and
 desktop applications, with a focus on complex workflows, reusable UI systems, and
 making data explorable through carefully designed interfaces.
 
@@ -118,9 +117,8 @@ extensions (2023–24) → the current stack.
 desktop, with a focus on complex workflows, data visualization, and reusable UI
 systems."
 
-**Medium:** "I'm Jeffrey, a design engineer at GeoSpatios in Palo Alto, building
-interfaces for Air-OS, a geospatial aviation operations platform. I also build
-products across web, mobile, and desktop, including Husky Search, Tourius Sports,
+**Medium:** "I'm Jeffrey, a design engineer based in Palo Alto. I build products
+across web, mobile, and desktop, including Husky Search, Tourius Sports,
 and C3 Desktop. I graduated from the University of Washington with a B.S. in
 Astronomy in 2025, and care as much about how software feels as what it does."
 

@@ -8,9 +8,9 @@ import { GitHubContributionsSection } from "./home/GitHubContributionsSection";
 const HERO_TEXT_1 = `
 
 <p>
-I'm a design engineer at GeoSpatios based in <span class='font-medium text-zinc-100'>Palo Alto, CA</span>, building interfaces for Air-OS, a geospatial aviation operations platform.
+I'm a design engineer based in <span class='font-medium text-zinc-100'>Palo Alto, CA</span>, building products across web, mobile, and desktop.
 </p>
-<p>I build products across web, mobile, and desktop, with a focus on complex workflows, data visualization, and reusable UI systems. I graduated from the University of Washington with a B.S. in Astronomy in 2025.</p>
+<p>I focus on complex workflows, data visualization, and reusable UI systems. I graduated from the University of Washington with a B.S. in Astronomy in 2025.</p>
 
 `.trim();
 

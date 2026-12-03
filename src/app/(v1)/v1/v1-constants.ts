@@ -18,7 +18,7 @@ export const V1_TRANSITION = {
 export const HERO_SUBTEXT = "Design engineer in Palo Alto.";
 
 export const ABOUT_PARAGRAPHS = [
-  "I'm a design engineer at GeoSpatios, building Air-OS, a geospatial aviation operations platform. I design and build interfaces for exploring aircraft movement, weather, and operational constraints over time.",
+  "I'm a design engineer based in Palo Alto. I care about making complex workflows easier to navigate, from interfaces for exploring data to mobile and desktop apps.",
   "I also build products across web, mobile, and desktop, including Husky Search, Tourius Sports, and C3 Desktop. I graduated from the University of Washington with a B.S. in Astronomy in 2025. Away from a keyboard, I'm usually on a badminton court.",
 ];
 
