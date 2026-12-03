@@ -1,7 +1,7 @@
 "use client";
 
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { useEffect, useRef } from "react";
+import { AnimatePresence, motion, useAnimationControls, useReducedMotion } from "motion/react";
+import { useEffect, useRef, type RefObject } from "react";
 import { cn } from "@/lib/utils";
 import { SocialItems } from "./social-items";
 import { useV1Store } from "./v1-state";
@@ -39,11 +39,11 @@ const topLineVariants = {
   step2: { opacity: 0, scaleX: 1, transition: TRANSITION_STEP2 },
 };
 
-// The bottom line stays as the hero's baseline and scrolls with the page.
+// The welcome box's bottom edge becomes the About / Selected work separator.
+const welcomeBaselineY = `calc(50vh + ${HERO_HEIGHT_1 / 2 - 1}px)`;
 const bottomLineVariants = {
-  initial: { opacity: 0, scaleX: 0 },
-  step1: { opacity: 1, scaleX: 1, transition: TRANSITION_STEP1 },
-  step2: { opacity: 1, scaleX: 1, transition: TRANSITION_STEP2 },
+  initial: { opacity: 0, scaleX: 0, y: welcomeBaselineY },
+  step1: { opacity: 1, scaleX: 1, y: welcomeBaselineY, transition: TRANSITION_STEP1 },
 };
 
 const enterRight = {
@@ -62,10 +62,40 @@ const enterRight = {
   },
 };
 
-export function V1Hero() {
+export function V1Hero({ aboutRef }: { aboutRef: RefObject<HTMLDivElement | null> }) {
   const { initStep, setInitStep } = useV1Store();
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
   const reducedMotion = useReducedMotion();
+  const bottomLineControls = useAnimationControls();
+
+  useEffect(() => {
+    if (initStep === 1) {
+      void bottomLineControls.start("step1");
+      return;
+    }
+
+    const about = aboutRef.current;
+    if (!about) return;
+
+    let previousTarget: number | undefined;
+    const moveToWorkBoundary = () => {
+      // Use the finished hero height, not its in-flight animated height.
+      const target = HERO_HEIGHT_2 + 48 + about.getBoundingClientRect().height;
+      if (target === previousTarget) return;
+      previousTarget = target;
+      const destination = { opacity: 1, scaleX: 1, y: `calc(0vh + ${target}px)` };
+      if (reducedMotion) {
+        bottomLineControls.set(destination);
+      } else {
+        void bottomLineControls.start({ ...destination, transition: TRANSITION_STEP2 });
+      }
+    };
+
+    moveToWorkBoundary();
+    const observer = new ResizeObserver(moveToWorkBoundary);
+    observer.observe(about);
+    return () => observer.disconnect();
+  }, [initStep, reducedMotion, aboutRef, bottomLineControls]);
 
   useEffect(() => {
     if (initStep !== 1) return;
@@ -93,7 +123,7 @@ export function V1Hero() {
 
   return (
     <div
-      className="flex flex-col items-center justify-center"
+      className="relative flex flex-col items-center justify-center"
       style={{
         height: initStep === 1 ? "100vh" : `${HERO_HEIGHT_2 + 48}px`,
         transition: `height ${TRANSITION_STEP2.duration}s cubic-bezier(${V1_EASE.join(",")})`,
@@ -115,7 +145,16 @@ export function V1Hero() {
         className="bg-border fixed top-0 bottom-0 w-px z-10 pointer-events-none left-1/2"
       />
 
-      {/* Hero content — horizontal lines are absolute inside so they scroll with the hero */}
+      {/* Same line in both phases; it travels below About, above Selected work. */}
+      <motion.div
+        variants={bottomLineVariants}
+        initial={reducedMotion ? false : "initial"}
+        animate={bottomLineControls}
+        className="bg-border absolute top-0 h-px z-10 pointer-events-none"
+        style={{ width: "100vw", left: "50%", x: "-50%" }}
+      />
+
+      {/* Hero content and welcome box's top line. */}
       <div
         className="w-full mx-auto relative"
         style={{
@@ -133,14 +172,12 @@ export function V1Hero() {
           style={{ width: "100vw", left: "50%", x: "-50%" }}
         />
 
-        {/* Bottom horizontal line — the hero's baseline */}
-        <motion.div
-          variants={bottomLineVariants}
-          initial={reducedMotion ? false : "initial"}
-          animate={animateStep}
-          className="bg-border absolute bottom-0 h-px z-10 pointer-events-none"
-          style={{ width: "100vw", left: "50%", x: "-50%" }}
-        />
+        {/* The hero baseline is separate from the persistent welcome divider. */}
+        {initStep === 2 && (
+          <div
+            className="bg-border absolute bottom-0 left-1/2 h-px w-screen -translate-x-1/2 pointer-events-none"
+          />
+        )}
 
         <div
           className={cn(

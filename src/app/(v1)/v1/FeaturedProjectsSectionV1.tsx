@@ -11,7 +11,7 @@ export function FeaturedProjectsSectionV1() {
   const projects = HOME_PAGE_PROJECTS.filter((project) => project.current);
 
   return (
-    <V1Section title="Selected work">
+    <V1Section title="Selected work" hairline={false}>
       {/* Project grid */}
       <div className="grid w-full gap-x-12 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
         {projects.map((project, i) => (
