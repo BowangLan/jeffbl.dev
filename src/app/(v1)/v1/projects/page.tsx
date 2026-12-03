@@ -7,7 +7,8 @@ import { V1Frame } from "../v1-frame";
 
 export const metadata: Metadata = {
   title: "Projects | Jeffrey Lan",
-  description: "Projects built by Jeffrey Lan over the years.",
+  description:
+    "Web, mobile, and desktop projects by Jeffrey Lan, a design engineer in Palo Alto.",
 };
 
 function ProjectGrid({ projects }: { projects: Project[] }) {
@@ -75,13 +76,13 @@ export default function V1ProjectsPage() {
         </header>
 
         <section className="flex flex-col gap-6 pb-16">
-          <h2 className="text-xl font-light text-neutral-200">Now building</h2>
+          <h2 className="text-xl font-light text-neutral-200">Selected projects</h2>
           <ProjectGrid projects={HOME_PAGE_PROJECTS} />
         </section>
 
         <section className="relative flex flex-col gap-6 pt-12">
           <div className="v1-line absolute top-0 -left-8 -right-8 h-px pointer-events-none" />
-          <h2 className="text-xl font-light text-neutral-200">Earlier</h2>
+          <h2 className="text-xl font-light text-neutral-200">More projects</h2>
           <ProjectGrid projects={ARCHIVE_PROJECTS} />
         </section>
       </div>

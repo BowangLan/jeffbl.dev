@@ -15,11 +15,11 @@ export const V1_TRANSITION = {
   duration: 0.5,
 };
 
-export const HERO_SUBTEXT = "Full-stack engineer & founder in Seattle.";
+export const HERO_SUBTEXT = "Design engineer in Palo Alto.";
 
 export const ABOUT_PARAGRAPHS = [
-  "I build products end to end across web, mobile, and desktop: a course-planning platform for UW students, a Canvas desktop app for instructors, a badminton tournament app, and a growing set of AI-agent tools.",
-  "I'm an astronomy student at the University of Washington, where I also write control software for the Manastash Ridge Observatory. Away from a keyboard, I'm usually on a badminton court.",
+  "I'm a design engineer at GeoSpatios, building Air-OS, a geospatial aviation operations platform. I design and build interfaces for exploring aircraft movement, weather, and operational constraints over time.",
+  "I also build products across web, mobile, and desktop, including Husky Search, Tourius Sports, and C3 Desktop. I graduated from the University of Washington with a B.S. in Astronomy in 2025. Away from a keyboard, I'm usually on a badminton court.",
 ];
 
 export const ABOUT_TECH = [

@@ -18,7 +18,7 @@ export function ConnectSectionV1() {
           transition={V1_TRANSITION}
           className="max-w-prose text-sm md:text-base leading-relaxed text-neutral-400"
         >
-          Open to interesting products, teams, and collaborations.
+          Open to design engineering, frontend, and product engineering opportunities.
         </motion.p>
 
         <motion.a
@@ -62,7 +62,7 @@ export function V1Footer() {
         style={{ maxWidth: 56 * 16 }}
       >
         <p className="text-xs text-neutral-500">© 2026 Jeffrey Lan</p>
-        <p className="text-xs text-neutral-500">Seattle, WA</p>
+        <p className="text-xs text-neutral-500">Palo Alto, CA</p>
       </div>
     </footer>
   );

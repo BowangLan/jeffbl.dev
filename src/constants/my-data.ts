@@ -145,14 +145,20 @@ export const HOME_PAGE_PROJECTS: Project[] = [
     shortDescription:
       "Course search & planning platform for students at the University of Washington",
     longDescription:
-      "Husky Search replaces the university's static course catalog with a fast, explorable interface: full-text course search, gen-ed filters, major rankings, and an interactive prerequisite graph for reasoning about what to take and when.\n\nBuilt the prerequisite explorer as a graph UI (ReactFlow) and validated the interaction model with high-fidelity prototypes before committing to the full implementation. A schedule builder and plan studio let students assemble quarters directly from search results.\n\nCourse data stays current without manual updates: Python cron scrapers ingest live UW course data into Convex, so availability shown in the UI reflects the real catalog.",
+      "Husky Search brings course search, prerequisites, schedules, and evaluations across all three UW campuses into one planning interface. An interactive prerequisite graph and schedule builder help students explore courses and assemble a plan.\n\nBuilt a PostgreSQL pipeline that unifies catalog, schedule, prerequisite, and evaluation data, including courses without current offerings. The live enrollment pipeline uses Convex, PostgreSQL, and Redis, targeting five-second refreshes for courses in view and skipping Convex reads and writes for unchanged snapshots.\n\nReduced prerendered homepage HTML by 92% in a production build by trimming course-card payloads, loading course details on demand, and replacing an embedded base64 image.",
     websiteUrl: "https://huskysearch.fyi",
     githubUrl: "https://github.com/BowangLan/husky-search",
     dateRange: {
       start: "2025-08-01",
       ongoing: true,
     },
-    tags: [TECH_TAGS.nextjs, TECH_TAGS.convex, TECH_TAGS.python],
+    tags: [
+      TECH_TAGS.nextjs,
+      TECH_TAGS.convex,
+      TECH_TAGS.postgresql,
+      TECH_TAGS.redis,
+      TECH_TAGS.python,
+    ],
     content: [],
     current: true,
   },
@@ -272,12 +278,12 @@ export const ARCHIVE_PROJECTS: Project[] = [
     content: [],
   },
   {
-    title: "Tourius",
+    title: "Tourius Sports",
     slug: "tourius",
     shortDescription:
-      "Mobile app for following badminton tournaments on tournamentsoftware.com",
+      "Web and mobile app for following badminton tournaments, draws, players, and match results",
     longDescription:
-      "Tourius brings tournamentsoftware.com, the de facto home of competitive badminton draws, to mobile: tournaments, draws and brackets, live match and court views, player search, and announcements.\n\nBuilt as a Turborepo monorepo with an Expo app on React 19, Convex for realtime data, and Clerk for auth, prepared for App Store submission.\n\nThe latest iteration of a multi-year arc of badminton tournament tooling that started with the Toural admin platform in 2023.",
+      "Tourius Sports brings badminton tournaments, draws, players, and match results into a web and mobile experience backed by TournamentSoftware data.\n\nRedesigned the Expo app with a reusable React Native design system, match cards, and light and dark themes. Rebuilt tournament and draw screens with round timelines and entry search.\n\nBuilt persistent sync jobs that update match results per draw and refresh bracket structure on separate schedules, with configurable intervals, automatic retries, and an admin view for job status.",
     dateRange: {
       start: "2025-03-01",
       ongoing: true,
@@ -371,12 +377,12 @@ export const HOME_PAGE_EXPERIENCES: Experience[] = [
   {
     title: "Design Engineer",
     slug: "design-engineer-geospatios",
-    organization: "Geospatios",
+    organization: "GeoSpatios",
     location: "Palo Alto, CA",
     shortDescription:
-      "Designing and engineering Air-OS, applying spatial data analysis, computational modeling, and scientific programming to geospatial platform development.",
+      "Designing and building Air-OS interfaces for exploring aircraft movement, weather, and operational constraints over time.",
     longDescription:
-      "Leading the design, architecture, and implementation of Air-OS, a complex geospatial software platform. Applying an astronomy background in computational modeling, spatial data analysis, coordinate systems, image processing, numerical methods, and scientific programming to guide platform development. Using experience in data visualization, algorithm development, systems design, and research planning to shape both the product's implementation and its long-term technical direction.",
+      "Design and implement features for Air-OS, a geospatial aviation operations platform that models aircraft movement, weather, and operational constraints over time. Apply spatial and time-series analysis, coordinate systems, and data visualization to build interfaces for exploring aviation data.",
     content: "",
     dateRange: {
       start: "2026-03-24",
@@ -384,19 +390,18 @@ export const HOME_PAGE_EXPERIENCES: Experience[] = [
     },
   },
   {
-    title: "Lead Software Engineer",
+    title: "Lead Software Engineer (Part-Time)",
     slug: "lead-swe-performance-formula",
     organization: "Performance Formula",
     location: "Seattle, WA",
     shortDescription:
-      "Designed and implemented a cross-platform React Native app for iOS and Android, and built an internal admin tool in Next.js that reduced manual work by ~10 hours/week.",
+      "Built a React Native and Expo app for iOS and Android, plus a Next.js admin dashboard with LLM-assisted workflows that saves staff 10+ hours of manual work per week.",
     longDescription:
-      "Designed and implemented a cross-platform React Native application, translating product requirements into polished, interactive mobile experiences across iOS and Android. Built an internal admin tool in Next.js that streamlined operational workflows, reducing repetitive manual work by ~10 hours/week for staff. Iterated rapidly on UI and interaction patterns in collaboration with stakeholders, validating designs through working prototypes rather than static mockups.",
+      "Built a cross-platform iOS and Android app with React Native and Expo, using Convex for the backend and WorkOS for authentication. Built a Next.js admin dashboard with LLM-assisted data workflows, saving staff 10+ hours of manual work per week.",
     content: "",
     dateRange: {
       start: "2025-04-01",
-      end: "2026-03-20",
-      ongoing: false,
+      ongoing: true,
     },
   },
   {

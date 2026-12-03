@@ -15,7 +15,7 @@ const fontMono = Geist_Mono({
 export const metadata = {
   title: "Jeffrey Lan",
   description:
-    "Jeffrey Lan is a software engineer, founder, and student at University of Washington based in Seattle.",
+    "Jeffrey Lan is a design engineer at GeoSpatios in Palo Alto, building web, mobile, and desktop products with a focus on complex workflows and data visualization. University of Washington astronomy graduate.",
 };
 
 export default function RootLayout({
