@@ -3,6 +3,7 @@ import Link from "next/link";
 import { SectionTitle } from "@/components/ui/title";
 import { ExternalLink } from "./Link";
 import { FEATURE_PROJECTS } from "@/constants/my-data";
+import { ProjectThumbnail } from "./ProjectThumbnail";
 
 export function FeaturedProjectsSection() {
   return (
@@ -16,6 +17,7 @@ export function FeaturedProjectsSection() {
               key={project.slug}
               className="flex flex-col gap-3 group/project"
             >
+              <ProjectThumbnail project={project} />
               <h3 className="flex items-center gap-2 text-base font-normal text-neutral-100 hover:text-neutral-50 trans">
                 {project.websiteUrl ? (
                   <ExternalLink href={project.websiteUrl}>

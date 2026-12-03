@@ -226,6 +226,10 @@ export const ALL_PROJECTS: Project[] = [
   {
     title: "Husky Search",
     slug: "husky-search",
+    thumbnail: {
+      src: "/project-thumbnails/husky-search-web-4x3.png",
+      alt: "Husky Search course details with grade distribution and prerequisites",
+    },
     shortDescription:
       "Course search & planning platform for students at the University of Washington",
     longDescription:
@@ -294,6 +298,10 @@ export const ALL_PROJECTS: Project[] = [
   {
     title: "YouTube Muse",
     slug: "youtube-muse",
+    thumbnail: {
+      src: "/project-thumbnails/youtube-muse-4x3.png",
+      alt: "YouTube Muse playlist dashboard with its music player",
+    },
     shortDescription: "Lightweight music player built on top of YouTube",
     longDescription:
       "YouTube Muse turns YouTube into a focused, lightweight music player: no feed, no autoplay rabbit holes, just your music.\n\nStructured as a Bun + Turborepo monorepo shipping two targets from one codebase: a Next.js web app and an Electron desktop shell.\n\nIntegrates both official and unofficial YouTube APIs for search, playback, and library management.",
@@ -355,6 +363,10 @@ export const ALL_PROJECTS: Project[] = [
     title: "Tourius Sports",
     slug: "tourius",
     websiteUrl: "https://touriusports.pro/",
+    thumbnail: {
+      src: "/project-thumbnails/tourius-sports-4x3.png",
+      alt: "Tourius Sports tournament view with badminton match results",
+    },
     shortDescription:
       "Web and mobile app for following badminton tournaments, draws, players, and match results",
     longDescription:
