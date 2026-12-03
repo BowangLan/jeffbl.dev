@@ -401,7 +401,7 @@ export const HOME_PAGE_EXPERIENCES: Experience[] = [
     content: "",
     dateRange: {
       start: "2025-04-01",
-      ongoing: true,
+      end: "2026-03-24",
     },
   },
   {
@@ -431,7 +431,7 @@ export const HOME_PAGE_EXPERIENCES: Experience[] = [
     content: "",
     dateRange: {
       start: "2022-09-01",
-      ongoing: true,
+      end: "2026-03-24",
     },
   },
 ];
