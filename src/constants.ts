@@ -18,7 +18,7 @@ export const NICE_CUBIC = [0.19, 1, 0.22, 1];
 export const SANITY_CDN = "https://cdn.sanity.io";
 
 export const ABOUT_ME_TEXT = [
-  "I'm a design engineer based in Palo Alto. I work across web, mobile, and desktop, using React, Next.js, React Native, and Electron to make complex workflows easier to navigate. I graduated from the University of Washington with a B.S. in <span style='color: var(--primary-400-rgb); font-weight: 600'>Astronomy</span> in 2025.",
+  "I'm a design engineer based in Palo Alto. I work across web, mobile, and desktop, using React, Next.js, React Native, and Electron to make complex workflows easier to navigate. I graduated from the University of Washington with a B.S. in <span style='color: var(--primary-400-rgb); font-weight: 600'>Astronomy</span> in August 2025.",
   "<span class='primary-gradient-2' style='font-weight: 700'>I'm open to design engineering, frontend, and product engineering opportunities. If you're interested in working with me, feel free to reach out!</span>",
 ];
 

@@ -28,7 +28,7 @@ export const ABOUT_PARAGRAPHS = [
     >
       University of Washington
     </a>{" "}
-    with a B.S. in Astronomy in 2026. Away from a keyboard, I'm usually on a
+    with a B.S. in Astronomy in August 2025. Away from a keyboard, I'm usually on a
     badminton court.
   </span>,
 ];

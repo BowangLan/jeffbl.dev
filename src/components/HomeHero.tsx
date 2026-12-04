@@ -10,7 +10,7 @@ const HERO_TEXT_1 = `
 <p>
 I'm a design engineer based in <span class='font-medium text-zinc-100'>Palo Alto, CA</span>, building products across web, mobile, and desktop.
 </p>
-<p>I focus on complex workflows, data visualization, and reusable UI systems. I graduated from the University of Washington with a B.S. in Astronomy in 2025.</p>
+<p>I focus on complex workflows, data visualization, and reusable UI systems. I graduated from the University of Washington with a B.S. in Astronomy in August 2025.</p>
 
 `.trim();
 
