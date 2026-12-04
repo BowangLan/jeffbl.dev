@@ -134,7 +134,7 @@ export function V1Hero({ aboutRef }: { aboutRef: RefObject<HTMLDivElement | null
         variants={leftLineVariants}
         initial={reducedMotion ? false : "initial"}
         animate={animateStep}
-        className="bg-border fixed top-0 bottom-0 w-px z-10 pointer-events-none left-1/2"
+        className="hidden xl:block bg-border fixed top-0 bottom-0 w-px z-10 pointer-events-none left-1/2"
       />
 
       {/* Right vertical line */}
@@ -142,7 +142,7 @@ export function V1Hero({ aboutRef }: { aboutRef: RefObject<HTMLDivElement | null
         variants={rightLineVariants}
         initial={reducedMotion ? false : "initial"}
         animate={animateStep}
-        className="bg-border fixed top-0 bottom-0 w-px z-10 pointer-events-none left-1/2"
+        className="hidden xl:block bg-border fixed top-0 bottom-0 w-px z-10 pointer-events-none left-1/2"
       />
 
       {/* Same line in both phases; it travels below About, above Selected work. */}
