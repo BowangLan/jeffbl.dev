@@ -13,6 +13,8 @@ Next.js App Router code lives in `src/app` with route groups like `src/app/blogs
 ## Coding Style & Naming Conventions
 Use TypeScript everywhere; the project is `strict: true`. Prefer functional React components with the App Router convention of colocating `page.tsx`, `layout.tsx`, and route metadata. Import styles via Tailwind utility classes; keep custom CSS inside `src/app/globals.css`. Components use PascalCase filenames (`TechSection.tsx`), hooks/utilities use camelCase (`src/lib/fetchProjects.ts`). Run ESLint before pushing, and match the formatting already in the repo (double quotes, semicolons, 2-space indents).
 
+When experimenting with UI features, always select variants through URL search params and a map from variant keys to components.
+
 ## Testing Guidelines
 There is no dedicated test harness yet, so rely on `npm run lint` plus manual verification across key routes (home, `/blogs`, `/projects`, `/resume`). When adding complex logic, prefer colocated integration tests in `src/__tests__` using React Testing Library or Playwright, and name files `<Component>.test.tsx`. Block merges if new code lacks coverage or cannot be exercised manually.
 
