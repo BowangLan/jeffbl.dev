@@ -3,18 +3,16 @@
 import Link from "next/link";
 import { motion } from "motion/react";
 import { ProjectCard } from "@/components/ProjectCard";
-import { HOME_PAGE_PROJECTS } from "@/constants/my-data";
+import { FEATURE_PROJECTS } from "@/constants/my-data";
 import { V1Section } from "./v1-section";
 import { V1_TRANSITION } from "./v1-constants";
 
 export function FeaturedProjectsSectionV1() {
-  const projects = HOME_PAGE_PROJECTS.filter((project) => project.current);
-
   return (
     <V1Section title="Selected work" hairline={false}>
       {/* Project grid */}
       <div className="grid w-full gap-x-12 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-        {projects.map((project, i) => (
+        {FEATURE_PROJECTS.map((project, i) => (
           <motion.div
             key={project.slug}
             initial={{ opacity: 0, y: 16, filter: "blur(6px)" }}

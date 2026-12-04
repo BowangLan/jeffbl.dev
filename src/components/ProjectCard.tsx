@@ -1,6 +1,6 @@
 import { Tag } from "@/components/ui/Tag";
 import Link from "next/link";
-import { PiArrowUpRightBold } from "react-icons/pi";
+import { PiArrowUpRightBold, PiGithubLogo } from "react-icons/pi";
 
 interface ProjectCardProps {
   project: Project;
@@ -25,6 +25,17 @@ export function ProjectCard({ project }: ProjectCardProps) {
             className="text-neutral-500 hover:text-neutral-100 transition-colors duration-300"
           >
             <PiArrowUpRightBold className="size-3.5" />
+          </a>
+        )}
+        {project.githubUrl && (
+          <a
+            href={project.githubUrl}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={`View ${project.title} on GitHub`}
+            className="text-neutral-500 hover:text-neutral-100 transition-colors duration-300"
+          >
+            <PiGithubLogo className="size-3.5" />
           </a>
         )}
       </h3>

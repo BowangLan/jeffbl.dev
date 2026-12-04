@@ -2,18 +2,16 @@ import { Tag } from "@/components/ui/Tag";
 import Link from "next/link";
 import { SectionTitle } from "@/components/ui/title";
 import { ExternalLink } from "./Link";
-import { HOME_PAGE_PROJECTS } from "@/constants/my-data";
+import { FEATURE_PROJECTS } from "@/constants/my-data";
 
 export function FeaturedProjectsSection() {
-  const projects = HOME_PAGE_PROJECTS.filter((project) => project.current);
-
   return (
     <section className="mx-auto w-full max-w-4xl px-6 sm:px-8">
       <div>
         <SectionTitle>Projects</SectionTitle>
 
         <div className="grid gap-x-12 sm:grid-cols-2 lg:grid-cols-3 gap-y-8">
-          {projects.map((project) => (
+          {FEATURE_PROJECTS.map((project) => (
             <article
               key={project.slug}
               className="flex flex-col gap-3 group/project"

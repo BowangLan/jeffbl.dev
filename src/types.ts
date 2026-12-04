@@ -37,7 +37,6 @@ interface Project {
   dateRange: DateRange;
   tags: Tag[];
   content: any[];
-  current?: boolean;
 }
 
 interface Experience {

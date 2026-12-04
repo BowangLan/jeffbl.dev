@@ -3,13 +3,11 @@
 import { Tag } from "@/components/ui/Tag";
 import DefaultLayout from "@/components/layout/DefaultLayout";
 import { PageTitle } from "@/components/ui/title";
-import { HOME_PAGE_PROJECTS } from "@/constants/my-data";
+import { ALL_PROJECTS } from "@/constants/my-data";
 import Link from "next/link";
 import { PiArrowUpRightBold } from "react-icons/pi";
 
 export default function ProjectsPage() {
-  const projects = HOME_PAGE_PROJECTS;
-
   return (
     <DefaultLayout active="/projects">
       <div className="relative flex min-h-screen flex-col -mx-4 text-[15px] sm:text-base md:-mx-8">
@@ -19,7 +17,7 @@ export default function ProjectsPage() {
 
         <section className="mx-auto w-full max-w-4xl px-6 pb-16 sm:px-8 sm:pb-20">
           <div className="grid gap-6 sm:gap-8">
-            {projects.map((project) => (
+            {ALL_PROJECTS.map((project) => (
               <article
                 key={project.slug}
                 className="group flex flex-col gap-3 border-b border-neutral-800/70 pb-6 last:border-b-0"

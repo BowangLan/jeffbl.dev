@@ -25,6 +25,16 @@ export const TECH_TAGS: Record<string, Tag> = {
     name: "Swift",
     categories: [],
   },
+  rust: {
+    slug: "rust",
+    name: "Rust",
+    categories: [],
+  },
+  webassembly: {
+    slug: "webassembly",
+    name: "WebAssembly",
+    categories: [],
+  },
 
   // styling
   tailwindcss: {
@@ -67,6 +77,11 @@ export const TECH_TAGS: Record<string, Tag> = {
   reactnative: {
     slug: "reactnative",
     name: "React Native",
+    categories: [],
+  },
+  one: {
+    slug: "one",
+    name: "One",
     categories: [],
   },
   expo: {
@@ -115,6 +130,11 @@ export const TECH_TAGS: Record<string, Tag> = {
   },
 
   // dev tools
+  bun: {
+    slug: "bun",
+    name: "Bun",
+    categories: [],
+  },
   git: {
     slug: "git",
     name: "Git",
@@ -138,7 +158,71 @@ export const TECH_TAGS: Record<string, Tag> = {
 } as const;
 
 // longDescription uses \n\n to separate paragraphs; detail pages split on it.
-export const HOME_PAGE_PROJECTS: Project[] = [
+export const ALL_PROJECTS: Project[] = [
+  {
+    title: "Astro LC",
+    slug: "astro-lc",
+    shortDescription:
+      "Interactive workspace for exploring astronomical light curves and searching for periodic signals",
+    longDescription:
+      "Astro LC brings Kepler, K2, and TESS observations into an interactive workspace for exploring light curves and target-pixel data. Search MAST or open local FITS files, inspect pixel frames, define apertures, and compare extracted flux layers.\n\nScientific processing runs locally in browser Web Workers, with TypeScript algorithms and shared Rust kernels exposed through WebAssembly. A FastAPI service handles archive searches and downloads, while filtering, detrending, and BLS and Lomb–Scargle period searches run in the browser.\n\nBuilt numerical parity and benchmark harnesses against Lightkurve reference workflows, with documented compatibility boundaries for each operation and dataset.",
+    githubUrl: "https://github.com/BowangLan/astro-lc",
+    dateRange: {
+      start: "2026-12-01",
+      ongoing: true,
+    },
+    tags: [
+      TECH_TAGS.react,
+      TECH_TAGS.rust,
+      TECH_TAGS.webassembly,
+      TECH_TAGS.fastapi,
+    ],
+    content: [],
+  },
+  {
+    title: "Google Health Sync",
+    slug: "google-health",
+    shortDescription:
+      "Personal health dashboard for nutrition, calorie budgets, and weight trends, synced with Google Health",
+    longDescription:
+      "Google Health Sync brings nutrition and weight tracking into one personal dashboard. Log meals and weigh-ins, compare calorie intake with calories burned, and follow protein goals and macro breakdowns alongside a daily food journal.\n\nLinked weight, calorie, and protein charts show trends across 30 days to a year. Seven-day weight averages and weekly change help track longer-term progress, while selecting a date in a chart opens that day's journal.\n\nBuilt with React, TypeScript, and a local Python service backed by the hsync CLI. Food and weight records are stored as editable Markdown files and synced with Google Health. New entries can sync immediately; local edits and deletions wait for an explicit push, with conflict detection and recovery journals for interrupted operations.",
+    githubUrl: "https://github.com/BowangLan/google-health",
+    dateRange: {
+      start: "2026-09-26",
+      ongoing: true,
+    },
+    tags: [TECH_TAGS.python, TECH_TAGS.react, TECH_TAGS.typescript],
+    content: [],
+  },
+  {
+    title: "Starbucks CLI",
+    slug: "starbucks-cli",
+    shortDescription:
+      "Unofficial TypeScript SDK and CLI for Starbucks menus, stores, accounts, and carts",
+    longDescription:
+      "Starbucks CLI exposes store search, menus, product customization, account information, and local cart management through an unofficial TypeScript SDK and command-line interface.\n\nThe client uses standard fetch requests with a persistent cookie jar. Sign-in runs the website's protection scripts in jsdom, and subsequent commands reuse the verified session without launching a browser.\n\nLocal carts support item customization and price quotes, with documented endpoint mappings and verification limits. Order submission is disabled by default and requires explicit opt-in; live submission remains unverified.",
+    githubUrl: "https://github.com/BowangLan/starbucks-cli",
+    dateRange: {
+      start: "2026-09-25",
+      ongoing: true,
+    },
+    tags: [TECH_TAGS.typescript, TECH_TAGS.bun],
+    content: [],
+  },
+  {
+    title: "Daily Activity",
+    slug: "daily-act-one",
+    shortDescription:
+      "Git and GitHub activity dashboard with an interactive daily dial and monthly calendar",
+    longDescription:
+      "Daily Activity visualizes Git commits and merged GitHub pull requests in an interactive 24-hour dial and monthly calendar. Selecting an hour reveals its activity, with counts grouped in the viewer's local time zone.\n\nBuilt with One and React Native, sharing the screen, SVG dial, and Reanimated interactions across web and native JavaScript bundles. Web is the current preview target; native device behavior has not yet been verified.\n\nA server-side collector reads local Git repositories and authenticated GitHub CLI results, deduplicates activity across identities, and persists monthly snapshots in SQLite. Shared Zustand state keeps daily and monthly views consistent and preserves displayed activity when a refresh fails.",
+    dateRange: {
+      start: "2026-11-14",
+      ongoing: true,
+    },
+    tags: [TECH_TAGS.one, TECH_TAGS.reactnative, TECH_TAGS.typescript],
+    content: [],
+  },
   {
     title: "Husky Search",
     slug: "husky-search",
@@ -160,7 +244,6 @@ export const HOME_PAGE_PROJECTS: Project[] = [
       TECH_TAGS.python,
     ],
     content: [],
-    current: true,
   },
   {
     title: "C3 Desktop",
@@ -176,7 +259,6 @@ export const HOME_PAGE_PROJECTS: Project[] = [
     },
     tags: [TECH_TAGS.electron, TECH_TAGS.fastapi, TECH_TAGS.shadcn],
     content: [],
-    current: true,
   },
   {
     title: "Anime Tracker",
@@ -193,7 +275,6 @@ export const HOME_PAGE_PROJECTS: Project[] = [
     },
     tags: [TECH_TAGS.nextjs, TECH_TAGS.react, TECH_TAGS.shadcn],
     content: [],
-    current: true,
   },
   {
     title: "Napsis",
@@ -209,7 +290,6 @@ export const HOME_PAGE_PROJECTS: Project[] = [
     },
     tags: [TECH_TAGS.tanstackstart, TECH_TAGS.convex, TECH_TAGS.postgresql],
     content: [],
-    current: true,
   },
   {
     title: "YouTube Muse",
@@ -225,7 +305,6 @@ export const HOME_PAGE_PROJECTS: Project[] = [
     },
     tags: [TECH_TAGS.nextjs, TECH_TAGS.electron, TECH_TAGS.motion],
     content: [],
-    current: true,
   },
   {
     title: "GHub",
@@ -241,12 +320,7 @@ export const HOME_PAGE_PROJECTS: Project[] = [
     },
     tags: [TECH_TAGS.swift, TECH_TAGS.git, TECH_TAGS.github],
     content: [],
-    current: true,
   },
-];
-
-// Earlier projects, shown on the full projects list and detail pages.
-export const ARCHIVE_PROJECTS: Project[] = [
   {
     title: "KG Chat",
     slug: "kg-chat",
@@ -280,6 +354,7 @@ export const ARCHIVE_PROJECTS: Project[] = [
   {
     title: "Tourius Sports",
     slug: "tourius",
+    websiteUrl: "https://touriusports.pro/",
     shortDescription:
       "Web and mobile app for following badminton tournaments, draws, players, and match results",
     longDescription:
@@ -368,10 +443,23 @@ export const ARCHIVE_PROJECTS: Project[] = [
   },
 ];
 
-export const ALL_PROJECTS: Project[] = [
-  ...HOME_PAGE_PROJECTS,
-  ...ARCHIVE_PROJECTS,
+// Controls which projects are featured and the order they appear in.
+export const FEATURE_PROJECT_SLUGS: string[] = [
+  "husky-search",
+  "tourius",
+  "astro-lc",
+  "daily-act-one",
+  "google-health",
+  "starbucks-cli",
 ];
+
+export const FEATURE_PROJECTS: Project[] = FEATURE_PROJECT_SLUGS.map((slug) => {
+  const project = ALL_PROJECTS.find((project) => project.slug === slug);
+  if (!project) {
+    throw new Error(`Featured project not found: ${slug}`);
+  }
+  return project;
+});
 
 export const HOME_PAGE_EXPERIENCES: Experience[] = [
   {
