@@ -1,5 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  async redirects() {
+    return [
+      { source: "/v1/projects/:path*", destination: "/projects/:path*", permanent: true },
+    ];
+  },
   images: {
     remotePatterns: [
       {

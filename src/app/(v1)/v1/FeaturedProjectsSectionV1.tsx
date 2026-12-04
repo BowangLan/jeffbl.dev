@@ -34,7 +34,7 @@ export function FeaturedProjectsSectionV1() {
         className="mt-10 flex w-full"
       >
         <Link
-          href="/v1/projects"
+          href="/projects"
           className="text-sm text-neutral-500 hover:text-neutral-100 transition-colors duration-300"
         >
           View all projects

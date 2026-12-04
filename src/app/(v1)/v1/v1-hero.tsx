@@ -185,7 +185,7 @@ export function V1Hero({ aboutRef }: { aboutRef: RefObject<HTMLDivElement | null
             initStep === 1 ? "items-center justify-center" : "items-start justify-end"
           )}
         >
-          <div className="flex flex-row items-end gap-4 w-full justify-start">
+          <div className="flex w-full min-w-0 flex-col items-start gap-4 lg:flex-row lg:items-end">
             <motion.h1
               initial={reducedMotion ? false : { opacity: 0, scale: 0.5, filter: "blur(6px)" }}
               animate={{
@@ -194,7 +194,7 @@ export function V1Hero({ aboutRef }: { aboutRef: RefObject<HTMLDivElement | null
                 filter: "blur(0px)",
                 transition: { ...TRANSITION_STEP2, duration: 0.5 },
               }}
-              className="text-5xl md:text-6xl"
+              className="min-w-0 text-4xl sm:text-5xl md:text-6xl"
             >
               <AnimatePresence mode="wait">
                 {initStep === 1 ? (
@@ -219,7 +219,7 @@ export function V1Hero({ aboutRef }: { aboutRef: RefObject<HTMLDivElement | null
                     className="inline-block"
                   >
                     <span className="font-thin">{`Hi, I'm `}</span>
-                    <span className="font-medium">Jeffrey Lan</span>
+                    <span className="font-medium whitespace-nowrap">Jeffrey Lan</span>
                   </motion.span>
                 )}
               </AnimatePresence>
@@ -228,10 +228,11 @@ export function V1Hero({ aboutRef }: { aboutRef: RefObject<HTMLDivElement | null
             <AnimatePresence>
               {initStep === 2 && (
                 <>
-                  <div className="flex-1" />
+                  <div className="hidden lg:block lg:flex-1" />
                   <motion.div
                     variants={enterRight}
                     custom={0.5}
+                    className="shrink-0"
                     initial={reducedMotion ? false : "initial"}
                     animate="animate"
                   >

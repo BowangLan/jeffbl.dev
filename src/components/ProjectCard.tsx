@@ -11,7 +11,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
     <article className="group/project flex flex-col">
       <h3 className="flex items-center gap-2 text-base/normal text-neutral-100">
         <Link
-          href={`/v1/projects/${project.slug}`}
+          href={`/projects/${project.slug}`}
           className="hover:underline underline-offset-4 decoration-neutral-600"
         >
           {project.title}

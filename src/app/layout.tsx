@@ -1,3 +1,6 @@
+import type { Metadata } from "next";
+import { DOMAIN } from "@/constants";
+import { pageMetadata, SITE_TITLE, SITE_DESCRIPTION } from "@/lib/metadata";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { GlobalProviders } from "./providers";
@@ -13,10 +16,10 @@ const fontMono = Geist_Mono({
   variable: "--font-mono",
 });
 
-export const metadata = {
-  title: "Jeffrey Lan",
-  description:
-    "Jeffrey Lan is a design engineer in Palo Alto, building web, mobile, and desktop products with a focus on complex workflows and data visualization. University of Washington astronomy graduate.",
+export const metadata: Metadata = {
+  metadataBase: new URL(DOMAIN),
+  ...pageMetadata(SITE_TITLE, SITE_DESCRIPTION, "/"),
+  alternates: undefined,
 };
 
 export default function RootLayout({

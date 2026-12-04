@@ -1,11 +1,12 @@
 import { Tag } from "@/components/ui/Tag";
+import { pageMetadata } from "@/lib/metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ExternalLink } from "@/components/Link";
 import { ALL_PROJECTS } from "@/constants/my-data";
-import { HERO_WIDTH_2 } from "../../v1-constants";
-import { V1Frame } from "../../v1-frame";
+import { HERO_WIDTH_2 } from "../../v1/v1-constants";
+import { V1Frame } from "../../v1/v1-frame";
 
 export function generateStaticParams() {
   return ALL_PROJECTS.map((project) => ({ slug: project.slug }));
@@ -18,11 +19,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const project = ALL_PROJECTS.find((p) => p.slug === slug);
-  if (!project) return { title: "Project not found | Jeffrey Lan" };
-  return {
-    title: `${project.title} | Jeffrey Lan`,
-    description: project.shortDescription,
-  };
+  if (!project) notFound();
+  return pageMetadata(
+    `${project.title} | Jeffrey Lan`,
+    project.shortDescription,
+    `/projects/${project.slug}`
+  );
 }
 
 function formatDateString(date: string) {
@@ -55,7 +57,7 @@ export default async function V1ProjectDetailPage({
       <div className="mx-auto w-full px-8" style={{ maxWidth: HERO_WIDTH_2 }}>
         <nav className="pt-8">
           <Link
-            href="/v1/projects"
+            href="/projects"
             className="text-sm text-neutral-500 hover:text-neutral-100 transition-colors duration-300"
           >
             ← Projects

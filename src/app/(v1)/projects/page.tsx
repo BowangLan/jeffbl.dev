@@ -1,15 +1,15 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import { ProjectCard } from "@/components/ProjectCard";
 import { ALL_PROJECTS } from "@/constants/my-data";
-import { HERO_WIDTH_2 } from "../v1-constants";
-import { V1Frame } from "../v1-frame";
+import { HERO_WIDTH_2 } from "../v1/v1-constants";
+import { V1Frame } from "../v1/v1-frame";
 
-export const metadata: Metadata = {
-  title: "Projects | Jeffrey Lan",
-  description:
-    "Web, mobile, and desktop projects by Jeffrey Lan, a design engineer in Palo Alto.",
-};
+export const metadata = pageMetadata(
+  "Projects | Jeffrey Lan",
+  "Web, mobile, and desktop projects by Jeffrey Lan, a design engineer in Palo Alto.",
+  "/projects"
+);
 
 function ProjectGrid({ projects }: { projects: Project[] }) {
   return (
