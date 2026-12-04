@@ -1,0 +1,193 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% default line height
+\linespread{1}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-8pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \linespread{1}
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+  \linespread{1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}\item
+  \renewcommand{\arraystretch}{0.9}
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-10pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Jeffrey Lan} \\ \vspace{1pt}
+    \small (206) 697-7826 $|$ \href{mailto:blan22020@gmail.com}{\underline{blan22020@gmail.com}} $|$
+    \href{https://jeffbl.dev}{\underline{jeffbl.dev}} $|$
+    \href{https://linkedin.com/in/jeffrey-lan}{\underline{linkedin.com/in/jeffrey-lan}} $|$
+    \href{https://github.com/BowangLan}{\underline{github.com/BowangLan}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Washington}{Seattle, WA}
+      {Bachelor of Science in Astronomy}{Sep 2020 -- Aug 2025}
+    \resumeItemListStart
+        \resumeItem{Relevant course work: Data Structures and Algorithms, Interaction Programming}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {Design Engineer}{Mar 2026 -- Present}
+      {GeoSpatios}{Palo Alto, CA}
+    \resumeItemListStart
+        \resumeItem{Design and implement features for \textbf{Air-OS}, a geospatial aviation operations platform modeling aircraft movement, weather, and operational constraints over time.}
+        \resumeItem{Apply spatial and time-series analysis, coordinate systems, and data visualization to build interfaces for exploring aviation data.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Lead Software Engineer (Part-Time)}{Apr 2025 -- Mar 2026}
+      {Performance Formula}{Seattle, WA}
+    \resumeItemListStart
+        \resumeItem{Built a cross-platform iOS and Android app with \textbf{React Native} and \textbf{Expo}, using \textbf{Convex} for the backend and \textbf{WorkOS} for authentication.}
+        \resumeItem{Built a \textbf{Next.js} admin dashboard with LLM-assisted data workflows, saving staff \textbf{10+ hours} of manual work per week.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Lead Software Engineer (Part-Time)}{Sep 2024 -- Aug 2025}
+      {Violet}{Seattle, WA}
+    \resumeItemListStart
+        \resumeItem{Shipped a production mobile app using \textbf{React Native} and \textbf{Expo}, owning UX decisions, component architecture, and end-to-end frontend implementation.}
+        \resumeItem{Translated evolving product requirements into interactive features, designing frontend systems that supported iteration while balancing usability, performance, and maintainability.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Husky Search - Web Application} \href{https://huskysearch.fyi}{\faLink}}{Aug 2025 -- Present}
+    \resumeItemListStart
+        \resumeItem{Built a course search and planning platform for all three UW campuses with an interactive prerequisite graph and schedule builder, unifying catalog, schedule, prerequisite, and evaluation data in \textbf{PostgreSQL}.}
+        \resumeItem{Built a live enrollment pipeline using \textbf{Convex}, \textbf{PostgreSQL}, and \textbf{Redis}, targeting five-second refreshes for courses in view and skipping Convex reads and writes for unchanged snapshots.}
+        \resumeItem{Reduced prerendered homepage HTML by \textbf{92\%} in a production build by trimming course-card payloads, loading details on demand, and replacing an embedded base64 image.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Tourius Sports - Web \& Mobile Application} \href{https://touriusports.pro/}{\faLink}}{Mar 2025 -- Present}
+    \resumeItemListStart
+        \resumeItem{Built a web and mobile experience for following badminton tournaments, draws, players, and match results backed by TournamentSoftware data.}
+        \resumeItem{Redesigned the \textbf{Expo} app with a reusable \textbf{React Native} design system, themed match cards, round timelines, and entry search.}
+        \resumeItem{Built persistent sync jobs for match results and bracket structure with separate schedules, configurable intervals, automatic retries, and an admin view for job status.}
+    \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Astro LC - Web Application} \href{https://github.com/BowangLan/astro-lc}{\faLink}}{Dec 2026 -- Present}
+    \resumeItemListStart
+        \resumeItem{Built an interactive \textbf{React} workspace for Kepler, K2, and TESS light curves and target-pixel data, supporting MAST searches, local FITS files, aperture selection, and extracted flux comparisons.}
+        \resumeItem{Implemented browser-based filtering, detrending, and BLS and Lomb--Scargle period searches in Web Workers using \textbf{TypeScript} and \textbf{Rust/WebAssembly}, with \textbf{FastAPI} for archive access.}
+        \resumeItem{Built numerical parity and benchmark harnesses against \textbf{Lightkurve} reference workflows, documenting compatibility boundaries for each operation and dataset.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+    \textbf{Languages}{: JavaScript, TypeScript, Java, Python, Go, SQL } \\
+    \textbf{Frameworks}{: React, Next.js, Fastify, Express.js, FastAPI, shadcn-ui, TailwindCSS, Celery, RabbitMQ} \\
+    \textbf{Database}{: MySQL, PostgreSQL, Redis, Neo4j, Convex} \\
+    \textbf{Developer Tools}{: Git, Docker, Cursor, Neovim, Claude Code, Codex, Railway, Vercel, Cloudflare, AWS, Google Cloud Platform, Vim} \\
+    }}
+\end{itemize}
+
+%-------------------------------------------
+\end{document}
