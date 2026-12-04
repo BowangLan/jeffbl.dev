@@ -1,7 +1,7 @@
 /* Custom cursor is only active for fine pointers (mouse/trackpad) */
-@media (pointer: fine) {
-  .v1-cursor-root,
-  .v1-cursor-root * {
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .v1-cursor-root:has(.custom-cursor[data-visible="true"]),
+  .v1-cursor-root:has(.custom-cursor[data-visible="true"]) * {
     cursor: none;
   }
 }
@@ -10,17 +10,37 @@
   position: fixed;
   top: 0;
   left: 0;
-  width: 20px;
-  height: 20px;
   pointer-events: none;
   z-index: 9999;
-  border-radius: 50%;
-  /* Invert the content inside the dot while keeping the result muted. */
-  -webkit-backdrop-filter: invert(1) brightness(0.65);
-  backdrop-filter: invert(1) brightness(0.65);
+  visibility: hidden;
+  mix-blend-mode: difference;
+  color: white;
+  opacity: 0.65;
 }
 
-@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+.custom-cursor[data-visible="true"] {
+  visibility: visible;
+}
+
+.custom-cursor-shape {
+  overflow: visible;
+  /* MousePointer2's top-left tip is the pointer hotspot. */
+  transform: translate(-4px, -4px);
+}
+
+.custom-cursor-shape path {
+  /* Four cubic segments let the 20px dot morph into the icon. */
+  d: path("M 4 -6 C 9.523 -6 14 -1.523 14 4 C 14 9.523 9.523 14 4 14 C -1.523 14 -6 9.523 -6 4 C -6 -1.523 -1.523 -6 4 -6 Z");
+  transition: d 160ms cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.custom-cursor-shape[data-interactive="true"] path {
+  /* Lucide MousePointer2, with its built-in corner arcs removed.
+     Scaled 1.6x around the fixed (4, 4) pointer hotspot. */
+  d: path("M 4 4 C 13.0672 7.7328 22.1328 11.4672 31.2 15.2 C 26.9328 16.2672 22.6672 17.3328 18.4 18.4 C 17.3328 22.6672 16.2672 26.9328 15.2 31.2 C 11.4672 22.1328 7.7328 13.0672 4 4 Z");
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
   .custom-cursor {
     display: none;
   }
