@@ -54,6 +54,16 @@ export const TECH_TAGS: Record<string, Tag> = {
   },
 
   // frameworks
+  webgl: {
+    slug: "webgl",
+    name: "WebGL 2",
+    categories: [],
+  },
+  gpui: {
+    slug: "gpui",
+    name: "GPUI",
+    categories: [],
+  },
   react: {
     slug: "react",
     name: "React",
@@ -160,6 +170,51 @@ export const TECH_TAGS: Record<string, Tag> = {
 // longDescription uses \n\n to separate paragraphs; detail pages split on it.
 export const ALL_PROJECTS: Project[] = [
   {
+    title: "Telltale",
+    slug: "telltale",
+    shortDescription:
+      "A native macOS dashboard that turns shell output into floating charts, gauges, and tables",
+    longDescription:
+      "Telltale lets you keep an eye on a command while you work. A panel can show memory usage as a gauge, plot network traffic over time, or list the processes using the most RAM. Panels float across macOS Spaces without taking keyboard focus.\n\nBuilt with Rust and GPUI, Telltale can run a command once, poll it on a schedule, or stream each new line as a reading. Edits to a single TOML file update the dashboard live. If an edit fails, the last working dashboard stays on screen.",
+    githubUrl: "https://github.com/BowangLan/telltale",
+    dateRange: {
+      start: "2026-12-20",
+      ongoing: true,
+    },
+    tags: [TECH_TAGS.rust, TECH_TAGS.gpui],
+    content: [],
+  },
+  {
+    title: "Rastropy",
+    slug: "rastropy",
+    shortDescription:
+      "Rust implementations of selected Astropy operations for faster astronomy workflows in Python",
+    longDescription:
+      "Rastropy lets astronomers speed up existing Python code by changing an import or wrapping a section in a context manager. Supported calls run in Rust, and Astropy handles inputs outside that coverage.\n\nI tested the implementations against Astropy and benchmarked them on real astronomy workflows. In one Kepler flare search, both versions found the same 5,974 candidates. Rastropy took 138 milliseconds compared with 30.46 seconds for Astropy.",
+    githubUrl: "https://github.com/BowangLan/rastropy",
+    dateRange: {
+      start: "2026-12-14",
+      ongoing: true,
+    },
+    tags: [TECH_TAGS.rust, TECH_TAGS.python],
+    content: [],
+  },
+  {
+    title: "Audisand",
+    slug: "audisand",
+    shortDescription:
+      "Ten interactive sand sculptures that scatter in the wind and take shape again",
+    longDescription:
+      "In Audisand, you can circle a whale made of sand or watch the wind carry away a fleet of crimson ships. Pause mid-gust and orbit the suspended grains to see the shape from another angle.\n\nWebGL 2 shaders light the individual grains and animate their movement. The browser generates the geometry, particles, and ambient sound locally, so the entire gallery runs offline from a single HTML file.",
+    githubUrl: "https://github.com/BowangLan/audisand",
+    dateRange: {
+      start: "2026-12-12",
+      ongoing: true,
+    },
+    tags: [TECH_TAGS.javascript, TECH_TAGS.webgl],
+    content: [],
+  },
+  {
     title: "Astro LC",
     slug: "astro-lc",
     shortDescription:
@@ -177,6 +232,21 @@ export const ALL_PROJECTS: Project[] = [
       TECH_TAGS.webassembly,
       TECH_TAGS.fastapi,
     ],
+    content: [],
+  },
+  {
+    title: "Amenus UI",
+    slug: "amenus-ui",
+    shortDescription:
+      "A React component library and live workbench for designing and testing themes across a full interface",
+    longDescription:
+      "Amenus UI pairs a Base UI component library with a shadcn registry. In Studio, you can browse complete interface examples, copy their TSX, and inspect the components behind each one.\n\nThe playground lets you change a design token and see its effect across individual controls and full layouts in light and dark mode. The Impact view traces a token through styling rules to the components that use it. You can export the changes as CSS.",
+    githubUrl: "https://github.com/BowangLan/amenus-ui",
+    dateRange: {
+      start: "2026-11-27",
+      ongoing: true,
+    },
+    tags: [TECH_TAGS.react, TECH_TAGS.typescript, TECH_TAGS.shadcn],
     content: [],
   },
   {
@@ -488,8 +558,8 @@ export const FEATURE_PROJECT_SLUGS: string[] = [
   "tourius",
   "astro-lc",
   "daily-act-one",
-  "google-health",
-  "starbucks-cli",
+  "telltale",
+  "amenus-ui",
 ];
 
 export const FEATURE_PROJECTS: Project[] = FEATURE_PROJECT_SLUGS.map((slug) => {
