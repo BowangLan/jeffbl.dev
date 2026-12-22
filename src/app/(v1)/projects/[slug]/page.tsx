@@ -2,6 +2,7 @@ import { Tag } from "@/components/ui/Tag";
 import { pageMetadata } from "@/lib/metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { ExternalLink } from "@/components/Link";
 import { ALL_PROJECTS } from "@/constants/my-data";
@@ -112,6 +113,34 @@ export default async function V1ProjectDetailPage({
             </p>
           ))}
         </section>
+
+        {project.screenshots && project.screenshots.length > 0 && (
+          <section aria-label={`${project.title} screenshots`} className="flex flex-col gap-8 pt-10">
+            {project.screenshots.map((screenshot) => (
+              <figure key={screenshot.src} className="flex flex-col gap-3">
+                <a
+                  href={screenshot.src}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Open full-size screenshot: ${screenshot.alt}`}
+                  className="overflow-hidden rounded-lg border border-neutral-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-neutral-400"
+                >
+                  <Image
+                    src={screenshot.src}
+                    alt={screenshot.alt}
+                    width={screenshot.width}
+                    height={screenshot.height}
+                    sizes="(min-width: 768px) 800px, calc(100vw - 64px)"
+                    className="h-auto w-full"
+                  />
+                </a>
+                <figcaption className="text-sm leading-relaxed text-neutral-500">
+                  {screenshot.caption}
+                </figcaption>
+              </figure>
+            ))}
+          </section>
+        )}
 
         <section className="flex flex-col gap-4 pt-10">
           <h2 className="text-sm text-neutral-500">Built with</h2>

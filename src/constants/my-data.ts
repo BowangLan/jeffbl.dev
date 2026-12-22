@@ -267,10 +267,37 @@ export const ALL_PROJECTS: Project[] = [
   {
     title: "Anime Tracker",
     slug: "anime-tracker",
+    thumbnail: {
+      src: "/project-thumbnails/anime-tracker-4x3.png",
+      alt: "Anime Tracker dashboard with today's releases, episode progress, and popular seasonal shows",
+    },
     shortDescription:
-      "Anime schedule dashboard for tracking airing shows by weekday",
+      "Seasonal anime dashboard for following shows, tracking episodes, and planning what to watch next",
     longDescription:
-      "Anime Tracker organizes currently airing anime by the weekday each show updates, with at-a-glance episode numbers, season progress, and countdowns calculated in the viewer's local timezone.\n\nAniList's GraphQL API supplies the live seasonal catalog, fetched on the server and revalidated hourly. Favorites and episode watch history stay local, so the app needs no account or backend.\n\nBuilt with Next.js 16 and React 19, with dedicated schedule, discovery, search, favorites, and anime detail views.",
+      "Anime Tracker brings the current anime season into one dashboard: today's releases, next-episode countdowns, catch-up progress, and a ranked list of popular shows. Following a show keeps its season progress close at hand.\n\nDedicated Schedule, Discover, Search, and Favorites views support different ways to find the next watch. Episode progress and favorites stay on the device, with no account required.\n\nBuilt with Next.js 16 and React 19, using AniList's GraphQL API for the seasonal catalog and airing data. Release times adapt to the viewer's local timezone.",
+    screenshots: [
+      {
+        src: "/project-screenshots/anime-tracker/home-desktop.png",
+        alt: "Anime Tracker desktop dashboard showing today's releases and popular shows",
+        caption: "The season at a glance, with today's episodes, catch-up progress, and popular shows.",
+        width: 1440,
+        height: 1080,
+      },
+      {
+        src: "/project-screenshots/anime-tracker/schedule-desktop.png",
+        alt: "Anime Tracker weekly release schedule",
+        caption: "A dedicated schedule for planning the week's viewing.",
+        width: 1440,
+        height: 1080,
+      },
+      {
+        src: "/project-screenshots/anime-tracker/discover-desktop.png",
+        alt: "Anime Tracker Discover view for browsing anime",
+        caption: "Discover shows beyond the daily release list.",
+        width: 1440,
+        height: 1080,
+      },
+    ],
     websiteUrl: "https://anime-tracker-phi-two.vercel.app",
     githubUrl: "https://github.com/BowangLan/anime-tracker",
     dateRange: {

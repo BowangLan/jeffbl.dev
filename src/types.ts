@@ -38,6 +38,13 @@ interface Project {
     src: string;
     alt: string;
   };
+  screenshots?: {
+    src: string;
+    alt: string;
+    caption: string;
+    width: number;
+    height: number;
+  }[];
   dateRange: DateRange;
   tags: Tag[];
   content: any[];

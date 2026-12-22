@@ -1,0 +1,32 @@
+{
+  "source": "https://anime-tracker-phi-two.vercel.app",
+  "capturedAt": "2026-12-06T23:50:52.068Z",
+  "method": "Playwright Chromium; live site with default empty local favorites. Desktop viewport 1440x1080; mobile viewport 390x844, full page.",
+  "screenshots": [
+    {
+      "file": "discover-desktop.png",
+      "width": 1440,
+      "height": 1080,
+      "sha256": "dd06ea831efe488a2ce3fbb9c50564b510084f13ca3d2c83a773c37f99319748"
+    },
+    {
+      "file": "home-desktop.png",
+      "width": 1440,
+      "height": 1080,
+      "sha256": "23e85c4990070c311fcd037da1bc04c642e9323c96b0d39140cc0d6ba26b5f8f"
+    },
+    {
+      "file": "home-mobile.png",
+      "width": 390,
+      "height": 968,
+      "sha256": "dfed1203a7564a7f5dd8c0c527f4988670364b970bed45b421146c6d4c07a2c4"
+    },
+    {
+      "file": "schedule-desktop.png",
+      "width": 1440,
+      "height": 1080,
+      "sha256": "3f1f3f897d592eb8bcd19bc557da6e98db77b6a75736f44272742f3aa4d0e244"
+    }
+  ],
+  "thumbnail": "Home screenshot resized to 1200x900 without cropping or repainting."
+}
